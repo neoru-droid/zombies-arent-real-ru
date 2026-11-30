@@ -1,9 +1,9 @@
 # Zombies Aren't Real - Русификатор
 
-3 009 строк кампании, снаряжения и кооператива, пиксельный шрифт `8x8` и гладкий `Tactical HUD` (`v1.3`, патч `0.44.0`, сборка Steam `26799228`, Windows и Steam Deck).
+3 104 строки кампании, снаряжения, редактора карт, Мастерской и кооператива, пиксельный шрифт `8x8` и гладкий `Tactical HUD` (`v2.0`, патч `0.45.1`, сборка Steam `26920962`, Windows и Steam Deck).
 
 ## Скачать
-**[Скачать русификатор v1.3 (ZIP)](https://github.com/neoru-droid/zombies-arent-real-ru/releases/download/v1.3.0/ZombiesArentReal-RU-v1.3.zip)** · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
+**[Скачать русификатор v2.0 (ZIP)](https://github.com/neoru-droid/zombies-arent-real-ru/releases/download/v2.0.0/ZombiesArentReal-RU-v2.0.zip)** · [Как установить](#установка) · [Страница перевода и видео-демо](https://neoru-droid.github.io/games/zombies-arent-real/) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
 
 ![Zombies Aren't Real - Русификатор](docs/screenshots/cover_wide.png)
 
@@ -28,20 +28,23 @@
 <details>
 <summary>Открыть игровые кадры (5)</summary>
 
-![Кампания и меню](docs/screenshots/guide_1_main_menu.png)
-![Планирование обороны](docs/screenshots/guide_2_planning_hud.png)
-![Бой с ордой](docs/screenshots/guide_3_battle_action.png)
-![Настройки и шрифты](docs/screenshots/guide_4_mutators_fonts.png)
-![Снаряжение и перки](docs/screenshots/guide_5_upgrades_or_endscreen.png)
+![Главное меню и выбор кампании](docs/screenshots/guide_1_main_menu.png)
+![Планирование обороны и нижняя панель](docs/screenshots/guide_2_planning_hud.png)
+![Бой с ордой в городе](docs/screenshots/guide_3_battle_action.png)
+![Настройки и выбор шрифта](docs/screenshots/guide_4_mutators_fonts.png)
+![Снаряжение, способности и перки](docs/screenshots/guide_5_upgrades_or_endscreen.png)
 
 </details>
 
 ## Обновления
+- **[v2.0](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v2.0.0)** - патч `0.45.1` (`26920962`, Update #3): +104 новые и 15 обновлённых строк (VSync, автопауза, архивные таблицы лидеров, круглые здания, покрытия грунта, зоны без вспышки, «Мои карты», языки Мастерской Steam), открытые словари в `translations/` и [паспорт терминологии](WORLD_BIBLE.md).
 - **[v1.3](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v1.3.0)** - патч `0.44.0` (`26799228`): +193 новые и 25 обновлённых строк (эвакуация, Ганшип, кооператив).
 - **[v1.2](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v1.2.0)** - правки снаряжения и подсказок гарнизона.
 - **[v1.1](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v1.1.0)** - адаптация под `0.43.1` и обновлённый установщик.
 - **[v1.0](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v1.0.0)** - первый выпуск: текст, `8x8` и `Tactical HUD`.
 
-Перевод сделан нейросетью и проверен в игре. Найдёте опечатку или косяк - пишите в [Issues](https://github.com/neoru-droid/zombies-arent-real-ru/issues).
+## Обратная связь и правки перевода
+Перевод сделан нейросетью и проверен в игре. Найдёте опечатку или косяк - пишите в [Issues](https://github.com/neoru-droid/zombies-arent-real-ru/issues), поправлю.
+Исходные словари открыты в папке [translations/](translations/) под лицензией MIT - правки можно предложить через Pull Request прямо в браузере на GitHub (участников разборов и PR указываю в истории обновлений).
 
-[Все переводы автора в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides) · [Релизы](https://github.com/neoru-droid/zombies-arent-real-ru/releases) · [MIT](LICENSE) (шрифты в `data/fonts/` под SIL OFL 1.1) · Автор: `neoru-droid`
+[Страница перевода и видео-демо](https://neoru-droid.github.io/games/zombies-arent-real/) · [Все переводы автора в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides) · [Релизы](https://github.com/neoru-droid/zombies-arent-real-ru/releases) · [MIT](LICENSE) (шрифты в `data/fonts/` под SIL OFL 1.1) · Автор: `neoru-droid`

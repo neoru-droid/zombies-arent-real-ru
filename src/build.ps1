@@ -58,7 +58,7 @@ try {
         }
 
         $payloadObj = @{
-            version      = "1.1.0"
+            version      = "2.0.0"
             app_id       = 5185890
             lang         = $langMap
             achievements = $achList
@@ -159,6 +159,7 @@ try {
         New-Item -ItemType Directory -Force -Path $outDir | Out-Null
     }
 
+    $skinCsPath = Join-Path $srcDir "InstallerSkin.cs"
     $cscArgs = @(
         "/nologo",
         "/optimize+",
@@ -177,6 +178,9 @@ try {
         "/resource:$resolvedPayloadGz,zar_ru_payload.gz",
         $csPath
     )
+    if (Test-Path -LiteralPath $skinCsPath) {
+        $cscArgs += $skinCsPath
+    }
 
     & $cscPath @cscArgs
     if ($LASTEXITCODE -ne 0) {

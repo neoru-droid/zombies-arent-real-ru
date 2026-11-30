@@ -3,7 +3,7 @@
     "name_en": "From the Edges",
     "name_ru": "С краёв карты",
     "desc_en": "No outbreak erupts inside the map. The horde walks in from the map's edges instead, in waves, the first at READY.",
-    "desc_ru": "Внутри карты вспышка не начинается. Вместо этого орда заходит с краёв карты волнами, первая - по нажатию \"К БОЮ\"."
+    "desc_ru": "Внутри карты вспышка не начинается. Вместо этого орда заходит с краёв карты волнами, первая - по нажатию «К БОЮ»."
   },
   "inside_the_walls.ini": {
     "name_en": "Inside the Walls",

@@ -22,7 +22,12 @@ from pathlib import Path
 from typing import Any, Protocol, TextIO
 
 TARGET_APP_ID = 5185890
-BOOSTY_URL = "https://boosty.to/cd_tixo"
+SITE_URL = (
+    "https://neoru-droid.github.io/games/zombies-arent-real/"
+    "?utm_source=installer&utm_medium=ru_setup&utm_campaign=zombies-arent-real"
+)
+GITHUB_URL = "https://github.com/neoru-droid/zombies-arent-real-ru"
+TELEGRAM_URL = "https://t.me/neoru_droid"
 GAME_FOLDER_NAME = "Zombies-Arent-Real"
 GAME_EXE_NAME = "zombies-arent-real.exe"
 SCHEMA_FILE_NAME = "UserGameStatsSchema_5185890.bin"
@@ -83,7 +88,7 @@ class BackupFileItem:
 @dataclass
 class BackupManifest:
     manifest_version: int = 1
-    installer_version: str = "1.1.0"
+    installer_version: str = "2.0.0"
     app_id: int = TARGET_APP_ID
     created_utc: str = ""
     updated_utc: str = ""
@@ -126,7 +131,7 @@ def _bundle_from_dict(root: dict[str, Any]) -> PayloadBundle | None:
     }
     lang_map = {str(k): str(v) for k, v in dict(root["lang"]).items()}
     return PayloadBundle(
-        version=str(root.get("version", "1.1.0")),
+        version=str(root.get("version", "2.0.0")),
         app_id=TARGET_APP_ID,
         lang=lang_map,
         fonts=fonts,
@@ -170,7 +175,7 @@ def _load_payload_from_data_dir(data_dir: Path) -> PayloadBundle | None:
         return None
     return _bundle_from_dict(
         {
-            "version": "1.3.0",
+            "version": "2.0.0",
             "app_id": TARGET_APP_ID,
             "lang": json.loads(lang_json.read_text(encoding="utf-8")),
             "fonts": fonts_b64,
@@ -502,7 +507,7 @@ def load_backup_manifest(manifest_path: Path) -> BackupManifest:
     ]
     return BackupManifest(
         manifest_version=int(root.get("manifest_version", 1)),
-        installer_version=str(root.get("installer_version", "1.1.0")),
+        installer_version=str(root.get("installer_version", "2.0.0")),
         app_id=int(root.get("app_id", TARGET_APP_ID)),
         created_utc=str(root.get("created_utc", "")),
         updated_utc=str(root.get("updated_utc", "")),
@@ -775,6 +780,21 @@ def _restore_schema_record(
         raise PermissionError(f"Исходная копия для {schema_target} сохранена в {backup_root}.")
 
 
+def _restore_settings_and_optional_fonts(
+    game_dir: Path, manifest: BackupManifest, log: Callable[[str], None]
+) -> None:
+    settings_path = game_dir / "steam_cloud" / "settings.ini"
+    if manifest.settings_existed and manifest.original_language_line and settings_path.is_file():
+        restored, _ = update_settings_language_bytes(
+            settings_path.read_bytes(), manifest.original_language_line
+        )
+        write_bytes_atomic(settings_path, restored)
+        log("Восстановлен исходный параметр языка в steam_cloud/settings.ini.")
+
+    for opt_font in OPTIONAL_FONTS:
+        (game_dir / opt_font).unlink(missing_ok=True)
+
+
 def uninstall_russifier(
     game_dir: Path,
     steam_dir: Path | None,
@@ -795,18 +815,7 @@ def uninstall_russifier(
     for rec in manifest.files:
         if rec.target_kind == "game":
             _restore_game_record(rec, game_dir, backup_root)
-
-    settings_path = game_dir / "steam_cloud" / "settings.ini"
-    if manifest.settings_existed and manifest.original_language_line and settings_path.is_file():
-        restored, _ = update_settings_language_bytes(
-            settings_path.read_bytes(), manifest.original_language_line
-        )
-        write_bytes_atomic(settings_path, restored)
-        log("Восстановлен исходный параметр языка в steam_cloud/settings.ini.")
-
-    for opt_font in OPTIONAL_FONTS:
-        (game_dir / opt_font).unlink(missing_ok=True)
-
+    _restore_settings_and_optional_fonts(game_dir, manifest, log)
     for rec in manifest.files:
         if rec.target_kind == "steam_schema":
             _restore_schema_record(rec, backup_root, steam_dir, manifest, log)
@@ -1008,13 +1017,15 @@ def run_gui_menu(
     steam_dir: Path | None,
     gui: GuiBackend,
 ) -> int:
-    title = "Zombies Aren't Real - Русификатор v1.3"
+    title = "Zombies Aren't Real - Русификатор v2.0"
     cur_game, cur_steam = game_dir, steam_dir
     while True:
         status_text = (
             f"Состояние: {_gui_state_label(cur_game)}\n"
             f"Папка игры: {cur_game or 'не найдена'}\n"
-            f"Boosty: {BOOSTY_URL}"
+            f"Видео-демо и сайт: {SITE_URL}\n"
+            f"GitHub: {GITHUB_URL}\n"
+            f"Telegram: {TELEGRAM_URL}"
         )
         items = [
             ("install", "Установить русификатор"),
@@ -1107,10 +1118,12 @@ def run_terminal_menu(
         valid = is_valid_game_dir(cur_game)
         state_lbl = ("Установлен" if is_russifier_installed(cur_game) else "Не установлен") if valid else "укажите папку игры"
         stdout.write(
-            f"\n=== Zombies Aren't Real - Русификатор v1.3 (Steam Deck / Linux) ===\n"
+            f"\n=== Zombies Aren't Real - Русификатор v2.0 (Steam Deck / Linux) ===\n"
             f"Папка игры: {cur_game if valid else 'не найдена'}\n"
             f"Состояние:  {state_lbl}\n"
-            f"Boosty:     {BOOSTY_URL}\n"
+            f"Сайт:       {SITE_URL}\n"
+            f"GitHub:     {GITHUB_URL}\n"
+            f"Telegram:   {TELEGRAM_URL}\n"
             f"1) Установить русификатор\n"
             f"2) Вернуть оригинал\n"
             f"3) Указать папку с игрой\n"
