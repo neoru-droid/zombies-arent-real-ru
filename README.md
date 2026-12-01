@@ -47,7 +47,7 @@
 Перевод сделан нейросетью и проверен в игре. Найдёте опечатку или косяк - пишите в [Issues](https://github.com/neoru-droid/zombies-arent-real-ru/issues), поправлю.
 Исходные словари открыты в папке [translations/](translations/) под лицензией MIT - правки можно предложить через Pull Request прямо в браузере на GitHub (участников разборов и PR указываю в истории обновлений).
 
-[Страница перевода и видео-демо](https://neoru-droid.github.io/games/zombies-arent-real/) · [Все переводы автора в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides) · [Релизы](https://github.com/neoru-droid/zombies-arent-real-ru/releases) · [MIT](LICENSE) (шрифты в `data/fonts/` под SIL OFL 1.1) · Автор: `neoru-droid`
+[Страница перевода и видео-демо](https://neoru-droid.github.io/games/zombies-arent-real/) · [Релизы](https://github.com/neoru-droid/zombies-arent-real-ru/releases) · [MIT](LICENSE) (шрифты в `data/fonts/` под SIL OFL 1.1) · Автор: `neoru-droid`
 
 ## Другие бесплатные русификаторы
 
@@ -59,4 +59,3 @@
 - [Deleted Wiki: Clean Up the Lost Files](https://github.com/neoru-droid/deleted-wiki-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3842897222)
 - [Frontier Tale](https://github.com/neoru-droid/frontier-tale-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840837132)
 - [We March as One](https://github.com/neoru-droid/we-march-as-one-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840161059)
-- [Все руководства автора в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)
