@@ -3,7 +3,7 @@
 3 104 строки кампании, снаряжения, редактора карт, Мастерской и кооператива, пиксельный шрифт `8x8` и гладкий `Tactical HUD` (`v2.0`, патч `0.45.1`, сборка Steam `26920962`, Windows и Steam Deck).
 
 ## Скачать
-**[Скачать русификатор v2.0 (ZIP)](https://github.com/neoru-droid/zombies-arent-real-ru/releases/download/v2.0.0/ZombiesArentReal-RU-v2.0.zip)** · [Как установить](#установка) · [Страница перевода и видео-демо](https://neoru-droid.github.io/games/zombies-arent-real/) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
+**[Скачать русификатор v2.0 (ZIP)](https://github.com/neoru-droid/zombies-arent-real-ru/releases/download/v2.0.0/ZombiesArentReal-RU-v2.0.zip)** · [Все версии](https://github.com/neoru-droid/zombies-arent-real-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
 
 ![Zombies Aren't Real - Русификатор](docs/screenshots/cover_wide.png)
 
@@ -11,6 +11,19 @@
 1. **Windows:** закройте игру, распакуйте архив и запустите `ZombiesArentReal-RU-Setup.exe` -> **«Установить русификатор»** *(при окне SmartScreen: «Подробнее» -> «Выполнить в любом случае»)*.
 2. **Steam Deck / Linux:** распакуйте архив в одну папку и выполните `sh install-steamdeck.sh` рядом с `.exe`.
 3. **Откат:** кнопка **«Вернуть оригинал»** в том же установщике. После обновлений игры запустите установку повторно.
+
+После установки папка игры выглядит так:
+
+```text
+Zombies-Arent-Real/
+  zombies-arent-real.exe
+  lang/
+    en.lang
+  fonts/
+    Carlito.ttf
+    Tactical_HUD.ttf
+  ru_backup_orig/
+```
 
 <details>
 <summary>Перевод названий 7 мутаторов (в игре остаются на английском)</summary>
@@ -47,7 +60,7 @@
 Перевод сделан нейросетью и проверен в игре. Найдёте опечатку или косяк - пишите в [Issues](https://github.com/neoru-droid/zombies-arent-real-ru/issues), поправлю.
 Исходные словари открыты в папке [translations/](translations/) под лицензией MIT - правки можно предложить через Pull Request прямо в браузере на GitHub (участников разборов и PR указываю в истории обновлений).
 
-[Страница перевода и видео-демо](https://neoru-droid.github.io/games/zombies-arent-real/) · [Релизы](https://github.com/neoru-droid/zombies-arent-real-ru/releases) · [MIT](LICENSE) (шрифты в `data/fonts/` под SIL OFL 1.1) · Автор: `neoru-droid`
+[Релизы](https://github.com/neoru-droid/zombies-arent-real-ru/releases) · [MIT](LICENSE) (шрифты в `data/fonts/` под SIL OFL 1.1) · Автор: `neoru-droid`
 
 ## Другие бесплатные русификаторы
 
