@@ -1,15 +1,15 @@
 # Zombies Aren't Real - Русификатор
 
-3 104 строки кампании, снаряжения, редактора карт, Мастерской и кооператива, пиксельный шрифт `8x8` и гладкий `Tactical HUD` (`v2.0`, патч `0.45.1`, сборка Steam `26920962`, Windows и Steam Deck).
+3 104 строки кампании, снаряжения, редактора карт, Мастерской и кооператива, пиксельный шрифт `8x8` и гладкий `Tactical HUD` (`v2.1`, 0 `.exe`, патч `0.45.1`, сборка Steam `26920962`, Windows и Steam Deck).
 
 ## Скачать
-**[Скачать русификатор v2.0 (ZIP)](https://github.com/neoru-droid/zombies-arent-real-ru/releases/download/v2.0.0/ZombiesArentReal-RU-v2.0.zip)** · [Все версии](https://github.com/neoru-droid/zombies-arent-real-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
+**[Скачать русификатор v2.1 (0 .exe, ZIP)](https://github.com/neoru-droid/zombies-arent-real-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/26d7826d5b81864f59faa7d2c03ecb1dbf89f9d06fbb8bd1cc90920fce823057) · [Все версии](https://github.com/neoru-droid/zombies-arent-real-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
 
 ![Zombies Aren't Real - Русификатор](docs/screenshots/cover_wide.png)
 
 ## Установка
-1. **Windows:** закройте игру, распакуйте архив и запустите `ZombiesArentReal-RU-Setup.exe` -> **«Установить русификатор»** *(при окне SmartScreen: «Подробнее» -> «Выполнить в любом случае»)*.
-2. **Steam Deck / Linux:** распакуйте архив в одну папку и выполните `sh install-steamdeck.sh` рядом с `.exe`.
+1. **Windows (0 .exe):** закройте игру, распакуйте архив целиком и запустите `ZombiesArentReal-RU-Install.bat` -> **«Установить русификатор»**.
+2. **Steam Deck / Linux:** распакуйте архив целиком и выполните `chmod +x install-steamdeck.sh && ./install-steamdeck.sh`.
 3. **Откат:** кнопка **«Вернуть оригинал»** в том же установщике. После обновлений игры запустите установку повторно.
 
 После установки папка игры выглядит так:
