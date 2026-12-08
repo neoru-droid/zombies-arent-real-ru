@@ -1,9 +1,9 @@
 # Zombies Aren't Real - Русификатор
 
-Кампания, снаряжение, редактор карт, Мастерская и кооператив, пиксельный шрифт и гладкий HUD (`v2.1`, патч `0.45.1`, сборка Steam `26920962`, Windows и Steam Deck).
+Кампания, снаряжение, редактор карт, Мастерская и кооператив, пиксельный шрифт и гладкий HUD (`v2.2`, патч `0.45.1`, сборка Steam `26920962`, Windows и Steam Deck).
 
 ## Скачать
-**[Скачать русификатор v2.1 (ZIP)](https://github.com/neoru-droid/zombies-arent-real-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/26d7826d5b81864f59faa7d2c03ecb1dbf89f9d06fbb8bd1cc90920fce823057) · [Все версии](https://github.com/neoru-droid/zombies-arent-real-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
+**[Скачать русификатор v2.2 (ZIP)](https://github.com/neoru-droid/zombies-arent-real-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/5d305bb853c2662ea27e0457dee8bad3a5627eb936e75287f354a93aa5c2f938) · [Все версии](https://github.com/neoru-droid/zombies-arent-real-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
 
 ![Zombies Aren't Real - Русификатор](docs/screenshots/cover_wide.png)
 
@@ -50,6 +50,8 @@ Zombies-Arent-Real/
 </details>
 
 ## Обновления
+- **[v2.2](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v2.2.0)** - исправлен полный откат `lang/ru.lang` и `steam_cloud/settings.ini` при удалении русификатора через кнопку «Вернуть оригинал».
+- **[v2.1](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v2.1.0)** - открытый WPF-установщик для Windows и обновлённый `install-steamdeck.sh`.
 - **[v2.0](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v2.0.0)** - патч `0.45.1` (`26920962`, Update #3): допереведены новые пункты (VSync, автопауза, архивные таблицы лидеров, круглые здания, покрытия грунта, зоны без вспышки, «Мои карты», языки Мастерской Steam), открытые словари в `translations/` и [паспорт терминологии](WORLD_BIBLE.md).
 - **[v1.3](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v1.3.0)** - патч `0.44.0` (`26799228`): допереведены новые тексты эвакуации, Ганшипа и кооператива.
 - **[v1.2](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v1.2.0)** - правки снаряжения и подсказок гарнизона.
