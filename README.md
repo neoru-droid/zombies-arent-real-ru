@@ -1,9 +1,9 @@
 # Zombies Aren't Real - Русификатор
 
-Кампания, снаряжение, редактор карт, Мастерская и кооператив, пиксельный шрифт и гладкий HUD (`v2.2`, патч `0.45.1`, сборка Steam `26920962`, Windows и Steam Deck).
+Кампания, снаряжение, редактор карт и мутаторов, Мастерская и кооператив до 4 игроков (`v2.3`, патч `0.46.6`, сборка Steam `27320262`, Windows и Steam Deck).
 
 ## Скачать
-**[Скачать русификатор v2.2 (ZIP)](https://github.com/neoru-droid/zombies-arent-real-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/5d305bb853c2662ea27e0457dee8bad3a5627eb936e75287f354a93aa5c2f938) · [Все версии](https://github.com/neoru-droid/zombies-arent-real-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
+**[Скачать русификатор v2.3 (ZIP)](https://github.com/neoru-droid/zombies-arent-real-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/4b1700a9155112d29a8810460795b1938894d00a2f6519282114be671f1a52e7) · [Все версии](https://github.com/neoru-droid/zombies-arent-real-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
 
 ![Zombies Aren't Real - Русификатор](docs/screenshots/cover_wide.png)
 
@@ -11,19 +11,6 @@
 1. **Windows:** закройте игру, распакуйте архив целиком и запустите `ZombiesArentReal-RU-Install.bat` -> **«Установить русификатор»**. Если игра установлена не в Steam или в нестандартной папке, выберите её кнопкой **«Обзор...»** в окне установщика.
 2. **Steam Deck / Linux:** распакуйте архив целиком и выполните `chmod +x install-steamdeck.sh && ./install-steamdeck.sh`.
 3. **Откат:** кнопка **«Вернуть оригинал»** в том же установщике. После обновлений игры запустите установку повторно.
-
-После установки папка игры выглядит так:
-
-```text
-Zombies-Arent-Real/
-  zombies-arent-real.exe
-  lang/
-    en.lang
-  fonts/
-    Carlito.ttf
-    Tactical_HUD.ttf
-  ru_backup_orig/
-```
 
 <details>
 <summary>Перевод названий 7 мутаторов (в игре остаются на английском)</summary>
@@ -50,13 +37,14 @@ Zombies-Arent-Real/
 </details>
 
 ## Обновления
-- **[v2.2](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v2.2.0)** - исправлен полный откат `lang/ru.lang` и `steam_cloud/settings.ini` при удалении русификатора через кнопку «Вернуть оригинал».
+- **[v2.3](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v2.3.0)** - адаптация под версию `0.46.6` (`27320262`): переведены кооператив до 4 игроков (общие и раздельные средства), редактор мутаторов, скрипты кампаний, скорость 8x и кнопка дальности; обновлён WPF-установщик.
+- **[v2.2](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v2.2.0)** - исправлен полный откат настроек и файла локализации при удалении русификатора.
 - **[v2.1](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v2.1.0)** - открытый WPF-установщик для Windows и обновлённый `install-steamdeck.sh`.
 - **[v2.0](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v2.0.0)** - патч `0.45.1` (`26920962`, Update #3): допереведены новые пункты (VSync, автопауза, архивные таблицы лидеров, круглые здания, покрытия грунта, зоны без вспышки, «Мои карты», языки Мастерской Steam), открытые словари в `translations/` и [паспорт терминологии](WORLD_BIBLE.md).
 - **[v1.3](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v1.3.0)** - патч `0.44.0` (`26799228`): допереведены новые тексты эвакуации, Ганшипа и кооператива.
 - **[v1.2](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v1.2.0)** - правки снаряжения и подсказок гарнизона.
 - **[v1.1](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v1.1.0)** - адаптация под `0.43.1` и обновлённый установщик.
-- **[v1.0](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v1.0.0)** - первый выпуск: текст, `8x8` и `Tactical HUD`.
+- **[v1.0](https://github.com/neoru-droid/zombies-arent-real-ru/releases/tag/v1.0.0)** - первый выпуск перевода текста и шрифтов.
 
 ## Обратная связь и правки перевода
 Перевод сделан нейросетью и проверен в игре. Найдёте опечатку или косяк - пишите в [Issues](https://github.com/neoru-droid/zombies-arent-real-ru/issues), поправлю.

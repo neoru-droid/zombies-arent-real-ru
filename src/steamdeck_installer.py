@@ -54,7 +54,7 @@ RU_TOP_HEADER: tuple[str, ...] = (
     "# has Cyrillic letters (the bundled Carlito when the chosen font has none, src/fontfiles.odin).",
 )
 
-PLACEHOLDER_PATTERN = re.compile(r"\{[^{}]+\}")
+PLACEHOLDER_PATTERN = re.compile(r"\{[A-Za-z0-9_:]+\}")
 VDF_PATH_PATTERN = re.compile(r'"path"\s+"([^"]+)"')
 ACF_INSTALLDIR_PATTERN = re.compile(r'"installdir"\s+"([^"]+)"')
 STATS_FILE_PATTERN = re.compile(r"^UserGameStats_(\d+)_5185890\.bin$", re.IGNORECASE)
@@ -88,7 +88,7 @@ class BackupFileItem:
 @dataclass
 class BackupManifest:
     manifest_version: int = 1
-    installer_version: str = "2.0.0"
+    installer_version: str = "2.3.0"
     app_id: int = TARGET_APP_ID
     created_utc: str = ""
     updated_utc: str = ""
@@ -131,7 +131,7 @@ def _bundle_from_dict(root: dict[str, Any]) -> PayloadBundle | None:
     }
     lang_map = {str(k): str(v) for k, v in dict(root["lang"]).items()}
     return PayloadBundle(
-        version=str(root.get("version", "2.0.0")),
+        version=str(root.get("version", "2.3.0")),
         app_id=TARGET_APP_ID,
         lang=lang_map,
         fonts=fonts,
@@ -175,7 +175,7 @@ def _load_payload_from_data_dir(data_dir: Path) -> PayloadBundle | None:
         return None
     return _bundle_from_dict(
         {
-            "version": "2.0.0",
+            "version": "2.3.0",
             "app_id": TARGET_APP_ID,
             "lang": json.loads(lang_json.read_text(encoding="utf-8")),
             "fonts": fonts_b64,
@@ -507,7 +507,7 @@ def load_backup_manifest(manifest_path: Path) -> BackupManifest:
     ]
     return BackupManifest(
         manifest_version=int(root.get("manifest_version", 1)),
-        installer_version=str(root.get("installer_version", "2.0.0")),
+        installer_version=str(root.get("installer_version", "2.3.0")),
         app_id=int(root.get("app_id", TARGET_APP_ID)),
         created_utc=str(root.get("created_utc", "")),
         updated_utc=str(root.get("updated_utc", "")),
@@ -1017,7 +1017,7 @@ def run_gui_menu(
     steam_dir: Path | None,
     gui: GuiBackend,
 ) -> int:
-    title = "Zombies Aren't Real - Русификатор v2.0"
+    title = "Zombies Aren't Real - Русификатор v2.3"
     cur_game, cur_steam = game_dir, steam_dir
     while True:
         status_text = (
@@ -1118,7 +1118,7 @@ def run_terminal_menu(
         valid = is_valid_game_dir(cur_game)
         state_lbl = ("Установлен" if is_russifier_installed(cur_game) else "Не установлен") if valid else "укажите папку игры"
         stdout.write(
-            f"\n=== Zombies Aren't Real - Русификатор v2.0 (Steam Deck / Linux) ===\n"
+            f"\n=== Zombies Aren't Real - Русификатор v2.3 (Steam Deck / Linux) ===\n"
             f"Папка игры: {cur_game if valid else 'не найдена'}\n"
             f"Состояние:  {state_lbl}\n"
             f"Сайт:       {SITE_URL}\n"
